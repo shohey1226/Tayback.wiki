@@ -27,6 +27,16 @@ PasswordAuthentication no
 # service ssh restart
 ```
 
+### Setting for Capistrano
+
+```
+$ cd Tayback
+$ vi Gemfile #comment in the below
+gem 'capistrano-rails', group: :development 
+$ cap install
+
+```
+
 ### Redis
 ```
 # apt-get install redis-server
