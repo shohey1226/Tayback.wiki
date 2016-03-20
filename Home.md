@@ -5,8 +5,17 @@
 
 ## Install
 
+
+
+```
+# vi /etc/ssh/sshd_config
+PasswordAuthentication no
+# service ssh restart
+```
+
 ### Redis
 ```
+# 
 # apt-get install redis-server
 ```
 
