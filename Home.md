@@ -5,9 +5,20 @@
 
 ## Install
 
-
+### Setting user for deployment
 
 ```
+# adduser deployer
+
+# passwd -l deployer # lock but not disabled so you can't use password anymore
+
+# sudo su - deployer # setup ssh
+deployer$ mkdir .ssh
+deployer$ vi .ssh/authorized_keys # copy and paste your public ssh key, and make sure that you can access from your pc that has the public ssh key
+
+
+# EDITOR=vi visudo  # deployer can use sudo wihout passwork
+deployer ALL=(ALL) NOPASSWD:ALL # add this at the bottom
 # vi /etc/ssh/sshd_config
 PasswordAuthentication no
 # service ssh restart
