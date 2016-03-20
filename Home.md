@@ -3,7 +3,7 @@
 * Postgres
 * Redis
 
-## Install
+## Installation
 
 ### Setting user for deployment
 
@@ -16,17 +16,16 @@
 deployer$ mkdir .ssh
 deployer$ vi .ssh/authorized_keys # copy and paste your public ssh key, and make sure that you can access from your pc that has the public ssh key
 
-
-# EDITOR=vi visudo  # deployer can use sudo wihout passwork
+# EDITOR=vi visudo  # deployer can use sudo without password
 deployer ALL=(ALL) NOPASSWD:ALL # add this at the bottom
-# vi /etc/ssh/sshd_config
+
+# vi /etc/ssh/sshd_config # no password auth by ssh
 PasswordAuthentication no
 # service ssh restart
 ```
 
 ### Redis
 ```
-# 
 # apt-get install redis-server
 ```
 
