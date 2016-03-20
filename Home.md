@@ -5,6 +5,9 @@
 
 ## Installation
 
+DigitalOcean has Rails image. This comes with Postgres and nginx.
+Follow https://www.digitalocean.com/community/tutorials/how-to-use-the-ruby-on-rails-one-click-application-on-digitalocean
+
 ### Setting user for deployment
 
 ```
