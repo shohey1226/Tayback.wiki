@@ -50,6 +50,12 @@ $ vi .bashrc # comment out like below in order to load env variable:
 # apt-get install postgresql postgresql-contrib # psql
 ```
 
+## Deployment
+
+```
+$ bundle exec cap production deploy
+```
+
 ## Start processes
 
 ```
