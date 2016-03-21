@@ -36,12 +36,17 @@ gem 'capistrano-rails', group: :development
 $ cap install
 
 $ ssh deployer@SERVER
-$ vi .bashrc # comment out like below in order to load env variable:
+$ vi .bashrc 
+## 1) comment out like below in order to load env variable:
 # If not running interactively, don't do anything
 #case $- in
 #    *i*) ;;
 #      *) return;;
 #esac
+
+## 2) Add env for rails
+export SECRET_KEY_BASE="yyyyy"
+export APP_DATABASE_PASSWORD="xxxxxxx"
 ```
 
 ### others
