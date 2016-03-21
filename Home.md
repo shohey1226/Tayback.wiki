@@ -35,22 +35,36 @@ $ vi Gemfile #comment in the below
 gem 'capistrano-rails', group: :development 
 $ cap install
 
+$ ssh deployer@SERVER
+$ vi .bashrc # comment out like below in order to load env variable:
+# If not running interactively, don't do anything
+#case $- in
+#    *i*) ;;
+#      *) return;;
+#esac
 ```
 
-### Redis
+### others
 ```
-# apt-get install redis-server
+# apt-get install redis-server # redis
+# apt-get install postgresql postgresql-contrib # psql
 ```
 
-## Start process
+## Start processes
 
-### Redis
 ```
 # service redis-server restart
+# service unicorn restart
+# service postgresql restart
 ```
 
 ## Database
 
 ```
  $ psql -h localhost -U rails -d Tayback_production # access to db
+```
+
+```
+ $ RAILS_ENV=production bundle exec rake db:drop:all # after stop unicorn
+ $ RAILS_ENV=production bundle exec rake db:setup
 ```
