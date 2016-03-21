@@ -49,3 +49,8 @@ $ cap install
 # service redis-server restart
 ```
 
+## Database
+
+```
+ $ psql -h localhost -U rails -d Tayback_production # access to db
+```
