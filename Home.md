@@ -64,9 +64,13 @@ $ bundle exec cap production deploy
 ## Start processes
 
 ```
+### Server side
 # service redis-server restart
 # service unicorn restart
 # service postgresql restart
+
+### Local for dev
+$ bundle exec sidekiq -q sidekiq 
 ```
 
 ## Database
